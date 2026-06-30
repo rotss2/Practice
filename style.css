@@ -1,0 +1,90 @@
+h1 {
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+p {
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    margin-top: 20px;
+}
+
+ul {
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    margin-top: 20px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+nav {
+    background-color: #0c945b;
+    padding: 10px;
+    /* Add these three lines below! */
+    position: sticky;
+    top: 0; 
+    z-index: 1000; 
+}
+nav ul {
+    display: flex;
+    flex-direction: row; /* This is the magic word that forces them horizontal! */
+    justify-content: space-around; /* This spreads them out evenly */
+    align-items: center; /* This perfectly centers them top-to-bottom inside the green bar */
+    margin: 0;
+    padding: 0;
+}
+nav li {
+    margin: 0 15px;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.product-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-around;
+    transform: translateY(-10px);
+    margin-top: 1500px;
+}
+img {
+    width: 100%;
+    height: auto;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #dfe7c8;
+    color: white;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+.hidden {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 1.5s ease-out;
+}
+.show {
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 1.5s ease-out;
+}
+/* This is where the product goes when it leaves the screen */
+.hidden-right {
+    opacity: 0;
+    transform: translateX(50px); /* Notice there is no minus sign! */
+    transition: all 1.5s ease-out;
+}
